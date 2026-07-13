@@ -1,0 +1,12 @@
+# 模式管理器通用指令服务
+#
+# command:    指令名称，如 "mapping_set_name", "mapping_start", "mapping_save_map", "mapping_stop"
+#             预留: "collect_set_map", "collect_set_wp_name", "collect_start", "collect_stop",
+#                   "cruise_set_map", "cruise_set_wp", "cruise_start"
+#             查询指令: "list_maps", "list_waypoints"
+# payload:    携带参数，如地图名称、文件名等。无参数时传空字符串。
+string command
+string payload
+---
+bool success
+string message
