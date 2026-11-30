@@ -12,6 +12,7 @@ add_service_files(
     GimbalAngle.srv
     GimbalYawFollow.srv
     ModeCommand.srv
+    RecordWaypointPitch.srv
     TransferMissionMedia.srv
     UploadImageBytes.srv
     UavCameraSetVideoResolution.srv
