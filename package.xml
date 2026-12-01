@@ -2,13 +2,14 @@
 <package format="2">
   <name>indooruav_msgs</name>
   <version>0.0.0</version>
-  <description>Service definitions for indoor UAV control.</description>
+  <description>Shared messages and services for indoor UAV control.</description>
 
   <maintainer email="lxy@todo.todo">lxy</maintainer>
   <license>TODO</license>
 
   <buildtool_depend>catkin</buildtool_depend>
 
+  <depend>std_msgs</depend>
   <build_depend>message_generation</build_depend>
   <exec_depend>message_runtime</exec_depend>
   <build_export_depend>message_runtime</build_export_depend>
