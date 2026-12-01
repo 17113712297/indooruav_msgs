@@ -1,0 +1,8 @@
+uint8 START=1
+uint8 END=2
+uint8 transition
+bool has_pitch
+float32 pitch
+---
+bool success
+string message

@@ -16,6 +16,7 @@ add_service_files(
     GimbalYawFollow.srv
     ModeCommand.srv
     RecordWaypointPitch.srv
+    RecordWaypointTransition.srv
     TransferMissionMedia.srv
     UploadImageBytes.srv
     UavCameraSetVideoResolution.srv
